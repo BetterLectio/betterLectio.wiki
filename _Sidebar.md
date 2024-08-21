@@ -1,0 +1,1 @@
+<img src="https://github.com/BetterLectio/betterLectio/blob/main/banner.png?raw=true">
